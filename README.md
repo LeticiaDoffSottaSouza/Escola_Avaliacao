@@ -41,54 +41,39 @@ Projeto desenvolvido para praticar a integração entre uma API REST e uma inter
 ### Ambiente de Desenvolvimento
 
 **IDE recomendada**
-
-- VS Code 1.90+
-
-Recomendado por oferecer suporte nativo para JavaScript, Node.js e extensões como Live Server.
+- VS Code
 
 ### Banco de Dados
 
 **SGBD**
-
-- XAMPP 8.2+
-- MySQL 8.0.36
-
-Utilizado para gerenciar o banco de dados relacional do sistema.
+- MariaDB
 
 ### Servidor de Aplicação
 
 **Back-end**
-
-- Node.js 20.11+
-- npm 10.2+
-
-Responsável pela execução da API REST.
+- Node.js
+- npm
 
 ---
 
 ## Tecnologias Utilizadas
 
 ### Back-end
-
 - Node.js
 - Express 4.18
 - MySQL2 3.9
 - CORS 2.8
-- Nodemon 3.0 (desenvolvimento)
+- Nodemon 3.0
 
 ### Front-end
-
 - HTML5
 - CSS3
 - JavaScript ES6+
 
 ### Ferramentas
-
 - VS Code
-- XAMPP
+- MariaDB
 - Google Chrome
-- Mozilla Firefox
-- Postman
 
 ---
 
@@ -97,7 +82,7 @@ Responsável pela execução da API REST.
 ### 1. Clone o repositório
 
 ```bash
-git clone + url do repositório
+git clone <url-do-repositorio>
 ```
 
 ### 2. Acesse a pasta do back-end
