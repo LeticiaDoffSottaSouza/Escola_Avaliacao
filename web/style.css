@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+:root {
+    --vinho: #7B1F2A;
+    --vinho-escuro: #5C181F;
+    --rosa-claro: #F8EDEB;
+    --rosa-medio: #FADCD9;
+    --rosa-escuro: #F8C4B4;
+    --branco: #FFFFFF;
+    --cinza: #6C757D;
+    --sombra: rgba(123, 31, 42, 0.2);
+    --overlay: rgba(248, 237, 235, 0.85);
+}
+
+body {
+    background-color: var(--rosa-claro);
+    width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    background-color: var(--vinho);
+    width: 100%;
+    padding: 15px 30px;
+    color: var(--branco);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    padding: 30px 0;
+    flex: 1;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border: 2px solid var(--rosa-medio);
+    border-radius: 8px;
+    background-color: var(--branco);
+    color: var(--vinho-escuro);
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--vinho);
+    box-shadow: 0 0 0 3px var(--rosa-medio);
+}
+
+button {
+    background-color: var(--vinho);
+    color: var(--branco);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: var(--vinho-escuro);
+    transform: translateY(-2px);
+}
+
+button.secondary {
+    background-color: var(--rosa-medio);
+    color: var(--vinho-escuro);
+}
+
+button.secondary:hover {
+    background-color: var(--rosa-escuro);
+}
+
+.btn-full {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.flex-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.flex-row button {
+    flex: 1;
+}
+
+.card {
+    background-color: var(--branco);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px var(--sombra);
+    border-left: 5px solid var(--vinho);
+    margin-bottom: 15px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card h3 {
+    color: var(--vinho-escuro);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--cinza);
+    margin: 5px 0;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--overlay);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+}
+
+.janela {
+    background-color: var(--branco);
+    width: 90%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px var(--sombra);
+    border-top: 5px solid var(--vinho);
+}
+
+.janela h2 {
+    color: var(--vinho-escuro);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.oculto {
+    display: none;
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    gap: 18px;
+}
+
+.login-box {
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px var(--sombra);
+    width: 100%;
+    max-width: 400px;
+    border-top: 5px solid var(--vinho);
+}
+
+.login-box h2 {
+    color: var(--vinho-escuro);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-link {
+    color: var(--vinho-escuro);
+    font-size: 0.95rem;
+}
+
+.login-link a {
+    color: var(--vinho);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+.info-bar {
+    background-color: var(--branco);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
+.info-bar span {
+    color: var(--vinho-escuro);
+    font-weight: 600;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.alert {
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    display: none;
+}
+
+.alert.erro {
+    background-color: #F8D7DA;
+    color: #721C24;
+    display: block;
+}
+
+.alert.sucesso {
+    background-color: #D4EDDA;
+    color: #155724;
+    display: block;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sistema de Atividades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo, <span id="nomeProfessor"></span></h1>
+        <button onclick="logout()">Sair</button>
+    </header>
+
+    <main>
+        <div class="info-bar">
+            <h2>Minhas Turmas</h2>
+            <button onclick="modalTurma.classList.remove('oculto')">+ Nova Turma</button>
+        </div>
+
+        <div id="listaTurmas" class="grid"></div>
+    </main>
+
+    <div id="modalTurma" class="modal oculto">
+        <div class="janela">
+            <h2>Cadastrar Turma</h2>
+            <form id="formTurma">
+                <label>Nome da Turma</label>
+                <input type="text" id="nomeTurma" required>
+                
+                <div class="flex-row">
+                    <button type="submit">Cadastrar</button>
+                    <button type="button" class="secondary" onclick="modalTurma.classList.add('oculto')">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
