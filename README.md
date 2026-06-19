@@ -82,7 +82,7 @@ Projeto desenvolvido para praticar a integração entre uma API REST e uma inter
 ### 1. Clone o repositório
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/LeticiaDoffSottaSouza/Escola_Avaliacao.git
 ```
 
 ### 2. Acesse a pasta do back-end
