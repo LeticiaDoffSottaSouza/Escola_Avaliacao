@@ -88,7 +88,7 @@ git clone https://github.com/LeticiaDoffSottaSouza/Escola_Avaliacao.git
 ### 2. Acesse a pasta do back-end
 
 ```bash
-cd sistema-atividades/api
+cd api/turmas_db
 ```
 
 ### 3. Instale as dependências
